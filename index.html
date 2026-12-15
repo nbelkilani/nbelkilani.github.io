@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noham Belkilani — Props / Chara Artist</title>
+
+    <!-- Chargement unique de la police Michroma depuis Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+
+    <!-- Lien relatif vers la feuille de style locale -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header fixe en haut de l'écran -->
+    <header class="site-header" id="site-header">
+        <div class="header-container">
+            <!-- Identité à gauche -->
+            <a href="#accueil" class="brand-logo">NOHAM BELKILANI</a>
+
+            <!-- Bouton Menu visible uniquement sur téléphone -->
+            <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+                Menu
+            </button>
+
+            <!-- Navigation principale à droite -->
+            <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#a-propos" class="nav-link">À propos</a></li>
+                    <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+        <!-- ==============================================================
+             SECTION 1 : ACCUEIL (Inspiration ZeroTrillion)
+             ============================================================== -->
+        <section id="accueil" class="page-section hero-section" aria-label="Accueil">
+            <!-- Arrière-plan visuel avec projet_a.jpg et voile violet sombre -->
+            <div class="hero-media">
+                <img src="media/projet_a.jpg" alt="Créature abyssale bioluminescente — Projet 3D Noham Belkilani" class="hero-bg-image">
+                <div class="hero-overlay"></div>
+            </div>
+
+            <!-- Contenu éditorial structuré façon ZeroTrillion -->
+            <div class="hero-container">
+                <!-- Titre monumental central -->
+                <div class="hero-center">
+                    <h1 class="hero-title">
+                        <span class="title-line">PROPS</span>
+                        <span class="title-line title-accent">&amp; CHARA</span>
+                        <span class="title-line">ARTIST</span>
+                    </h1>
+                </div>
+
+                <!-- Pied de section éditorial avec accroche et appel à l'action -->
+                <div class="hero-bottom-bar">
+                    <div class="hero-actions">
+                        <a href="#galerie" class="hero-cta">
+                            <span>EXPLORER LES PROJETS</span>
+                            <span class="cta-arrow" aria-hidden="true">↓</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================================================
+             SECTION 2 : QUI SUIS-JE (Inspiration Bessinski)
+             ============================================================== -->
+        <section id="a-propos" class="page-section about-section" aria-label="À propos">
+            <div class="about-container">
+                <!-- En-tête de section -->
+                <div class="about-header">
+                    <h2 class="section-title">À <span class="title-accent">PROPOS</span></h2>
+                </div>
+
+                <!-- Grille éditoriale asymétrique façon Bessinski (Portrait encadré + Présentation structurée) -->
+                <div class="about-grid">
+                    <!-- Colonne gauche : Portrait photo dans un cadre graphique sombre -->
+                    <div class="about-portrait-col">
+                        <div class="portrait-frame">
+                            <span class="frame-corner corner-tl" aria-hidden="true"></span>
+                            <span class="frame-corner corner-br" aria-hidden="true"></span>
+                            <img src="media/Photo.jpg" alt="Portrait de Noham Belkilani — Props / Chara Artist" class="about-portrait-img">
+                            <div class="portrait-caption">
+                                <span class="caption-name">NOHAM BELKILANI</span>
+                                <span class="caption-role">PROPS / CHARA ARTIST</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Colonne droite : Biographie, compétences pipeline et repères clés -->
+                    <div class="about-content-col">
+                        <p class="about-lead">
+                            Je me présente, je m'appelle <span class="text-highlight">Noham BELKILANI</span> et je suis un étudiant en 3ème année du <span class="text-highlight">Gaming Campus de Bordeaux</span> en spécialisation 3D dans la filière <span class="text-highlight">G.Art</span>.
+                        </p>
+
+                        <p class="about-text">
+                            J'aimerais me spécialiser en tant que <span class="text-highlight">Props Artiste</span> et <span class="text-highlight">Chara Artiste</span>, deux métiers que j'aime énormément et qui me permettent de créer ce que j'apprécie. Je suis prêt à apprendre dans un studio qui m'aidera à peaufiner mes connaissances et à m'en apporter de nouvelles.
+                        </p>
+
+                        <!-- Fiche technique inspirée des cartouches éditoriaux de Bessinski -->
+                        <div class="about-specs-grid">
+                            <div class="spec-item">
+                                <span class="spec-label">SPÉCIALITÉS</span>
+                                <span class="spec-value">Character Art • Creature Design • Props 3D</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">PIPELINE &amp; OUTILS</span>
+                                <span class="spec-value">ZBrush • Maya • Substance Painter • Unreal Engine</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">OBJECTIF ACTUEL</span>
+                                <span class="spec-value">Stage de fin d’études en studio de jeu vidéo</span>
+                            </div>
+                        </div>
+
+                        <div class="about-actions">
+                            <a href="#galerie" class="about-link-btn">
+                                <span>VOIR MES RÉALISATIONS</span>
+                                <span aria-hidden="true">→</span>
+                            </a>
+                            <a href="#contact" class="about-link-secondary">
+                                <span>ME CONTACTER</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================================================
+             SECTION 3 : GALERIE (Inspiration "I Live for Music" — Bill Chien)
+             ============================================================== -->
+        <section id="galerie" class="page-section gallery-section" aria-label="Galerie">
+            <div class="gallery-container">
+                <!-- En-tête éditorial minimaliste façon Bill Chien -->
+                <div class="gallery-header">
+                    <div class="gallery-heading-group">
+                        <h2 class="section-title">GALERIE <span class="title-accent">3D</span></h2>
+                    </div>
+                </div>
+
+                <!-- Grille éditoriale asymétrique inspirée de "I Live for Music" -->
+                <div class="bento-gallery">
+                    <!-- Projet 01 : Visuel principal large en haut -->
+                    <article class="gallery-card card-featured"
+                             data-title="BROKEN JAW"
+                             data-category="CHARACTER / CREATURE ART"
+                             data-tools="BLENDER • SUBSTANCE PAINTER • UNREAL ENGINE"
+                             data-description="Modélisation organique, texturing PBR émissif et intégration sous-marine temps réel."
+                             data-image="media/projet_a.jpg"
+                             tabindex="0"
+                             role="button"
+                             aria-label="Ouvrir le projet Broken Jaw en plein écran">
+                        <div class="card-media">
+                            <img src="media/projet_a.jpg" alt="Créature marine bioluminescente avec plaques dorées" loading="lazy">
+                            <div class="card-hover-veil">
+                                <span class="inspect-pill">+ INSPECTER</span>
+                            </div>
+                        </div>
+                        <div class="card-caption">
+                            <div class="caption-top">
+                                <span class="project-num">01</span>
+                                <span class="project-tag">CREATURE ART</span>
+                            </div>
+                            <h3 class="project-title">BROKEN JAW</h3>
+                            <p class="project-tools">Blender • Substance Painter • Unreal Engine</p>
+                        </div>
+                    </article>
+
+                    <!-- Projet 02 : Portrait / Buste Dark Fantasy à gauche -->
+                    <article class="gallery-card card-split"
+                             data-title="BLASPHEMOUS III — FAN CONCEPT"
+                             data-category="CHARACTER ART / SCULPT"
+                             data-tools="ZBRUSH • MAYA • SUBSTANCE PAINTER • UNREAL ENGINE"
+                             data-description="Sculpture haute définition d'un buste en armure ornementée, travail des matériaux métalliques patinés et mise en scène d'écran titre."
+                             data-image="media/projet_b.jpg"
+                             tabindex="0"
+                             role="button"
+                             aria-label="Ouvrir le projet Blasphemous III en plein écran">
+                        <div class="card-media">
+                            <img src="media/projet_b.jpg" alt="Buste en armure sombre inspiré de Blasphemous" loading="lazy">
+                            <div class="card-hover-veil">
+                                <span class="inspect-pill">+ INSPECTER</span>
+                            </div>
+                        </div>
+                        <div class="card-caption">
+                            <div class="caption-top">
+                                <span class="project-num">02</span>
+                                <span class="project-tag">CHARA ART</span>
+                            </div>
+                            <h3 class="project-title">THE PENITENT — BUSTE</h3>
+                            <p class="project-tools">ZBrush • Maya • Substance Painter • Unreal Engine</p>
+                        </div>
+                    </article>
+
+                    <!-- Projet 03 : Environnement & Props sous-marins à droite -->
+                    <article class="gallery-card card-split"
+                             data-title="DEEP TRENCH FLORA"
+                             data-category="PROPS / ENVIRONMENT ART"
+                             data-tools="MAYA • SUBSTANCE • UNREAL ENGINE"
+                             data-description="Création d'assets modulaires sous-marins, flore bioluminescente et ambiance volumétrique en temps réel."
+                             data-image="media/projet_c.jpg"
+                             tabindex="0"
+                             role="button"
+                             aria-label="Ouvrir le projet Deep Trench Flora en plein écran">
+                        <div class="card-media">
+                            <img src="media/projet_c.jpg" alt="Environnement sous-marin profond avec rayons lumineux" loading="lazy">
+                            <div class="card-hover-veil">
+                                <span class="inspect-pill">+ INSPECTER</span>
+                            </div>
+                        </div>
+                        <div class="card-caption">
+                            <div class="caption-top">
+                                <span class="project-num">03</span>
+                                <span class="project-tag">PROPS &amp; ENV</span>
+                            </div>
+                            <h3 class="project-title">DEEP TRENCH FLORA</h3>
+                            <p class="project-tools">Maya • Substance • Unreal Engine</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==============================================================
+             SECTION 4 : CONTACT (Inspiration bas de page heyflorent.com)
+             ============================================================== -->
+        <section id="contact" class="page-section contact-section" aria-label="Contact">
+            <div class="contact-container">
+                <!-- Partie principale : Grande invitation typographique & E-mail géant -->
+                <div class="contact-hero">
+                    <h2 class="contact-headline">
+                        UN PROJET, UN STAGE ?<br>
+                        <span class="title-accent">DISCUTONS-EN.</span>
+                    </h2>
+
+                    <!-- Bloc e-mail grand format protégé contre les bots + bouton copier -->
+                    <div class="contact-email-row">
+                        <a href="#contact" class="contact-big-email" id="protected-email-link" data-u="bmJlbGtpbGFuaQ==" data-d="Z2FtaW5nLmFydA==" aria-label="Envoyer un e-mail">
+                            <span id="protected-email-text">Afficher l'adresse e-mail</span>
+                            <span class="email-arrow" aria-hidden="true">↗</span>
+                        </a>
+
+                        <button type="button" class="copy-email-btn" id="copy-email-btn">
+                            COPIER L’ADRESSE
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Lignes éditoriales inspirées du footer structuré de heyflorent.com -->
+                <div class="contact-links-grid">
+                    <a href="https://www.artstation.com/belkilaninoham" target="_blank" rel="noopener noreferrer" class="contact-row-link">
+                        <span class="row-index">01</span>
+                        <span class="row-platform">ARTSTATION</span>
+                        <span class="row-handle">artstation.com/belkilaninoham</span>
+                        <span class="row-arrow" aria-hidden="true">↗</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/noham-belkilani-5034b6339/" target="_blank" rel="noopener noreferrer" class="contact-row-link">
+                        <span class="row-index">02</span>
+                        <span class="row-platform">LINKEDIN</span>
+                        <span class="row-handle">Noham Belkilani</span>
+                        <span class="row-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+
+                <!-- Pied de page minimaliste -->
+                <footer class="site-footer">
+                    <div class="footer-left">
+                        <span>© 2026 NOHAM BELKILANI</span>
+                        <span class="footer-sep">—</span>
+                        <span>PROPS / CHARA ARTIST</span>
+                    </div>
+
+                    <a href="#accueil" class="back-to-top">
+                        RETOUR EN HAUT ↑
+                    </a>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox plein écran pour inspecter chaque projet (façon Bill Chien) -->
+    <div class="lightbox" id="project-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+        <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+        <div class="lightbox-dialog">
+            <div class="lightbox-topbar">
+                <span class="lightbox-category" id="lightbox-category">CREATURE ART</span>
+                <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fermer l'aperçu">
+                    FERMER [ESC]
+                </button>
+            </div>
+            <div class="lightbox-image-wrapper">
+                <img src="" alt="" id="lightbox-img" class="lightbox-img">
+            </div>
+            <div class="lightbox-details">
+                <div class="lightbox-title-block">
+                    <h3 class="lightbox-title" id="lightbox-title">TITRE DU PROJET</h3>
+                    <p class="lightbox-tools" id="lightbox-tools">OUTILS</p>
+                </div>
+                <p class="lightbox-desc" id="lightbox-desc">Description du projet.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script local chargé en fin de page (sans module ni fetch) -->
+    <script src="js/main.js"></script>
+</body>
+</html>
