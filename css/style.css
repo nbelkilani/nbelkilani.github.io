@@ -799,7 +799,7 @@ body.modal-open {
 
 .contact-row-link {
     display: grid;
-    grid-template-columns: 60px 220px 1fr auto;
+    grid-template-columns: 220px 1fr auto;
     align-items: center;
     gap: 1.5rem;
     padding: 1.65rem 0.75rem;
